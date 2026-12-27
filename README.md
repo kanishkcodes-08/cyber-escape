@@ -35,7 +35,7 @@ Cyber Escape is an interactive puzzle-solving game where players must unlock 10 
 ## How to Run
 
 1. Clone or download this repository.
-2. Open `index.html` in your browser.
+2. Open `index8.html` in your browser.
 3. Start your mission and complete all 10 levels.
 
 ## Developer
